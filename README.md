@@ -1,4 +1,4 @@
-# GitHub Pages Portfolio (Kade-vibe, unique, overlap-fixed)
+Samyuktha Sampath portfolio
 
 ## What this includes
 - Full `index.html` and `style.css` (NOT placeholders)
